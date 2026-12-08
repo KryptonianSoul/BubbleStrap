@@ -52,3 +52,29 @@ Bubblestrap now runs on Linux. It manages [Sober](https://sober.vinegarhq.org) (
 
 The Linux build is in beta. If you hit a bug, open an issue or tell us in the Discord.
 
+
+## Linux support (Beta)
+
+Bubblestrap now runs on Linux. It manages [Sober](https://sober.vinegarhq.org) (the Linux Roblox client) through Flatpak.
+
+**Features**
+- Launch window: "Starting Roblox…" splash with Cancel
+- Launch Roblox / Save & Launch, plus Studio via Vinegar
+- Private server and game links (`roblox://`) open straight in Roblox
+- Fast Flags manager with profiles
+- Mods: cursors, old sounds, old avatar background, emoji fonts
+- Integrations: run apps before or after launch, and close them with Roblox
+- Menu and desktop shortcuts, game shortcuts
+
+**Requirements**
+- Linux x86_64
+- Flatpak (Sober is installed through it)
+
+**Install**
+1. Download `Bubblestrap-<version>-x86_64.AppImage` from the Releases page.
+2. Run `chmod +x Bubblestrap-*.AppImage`, then `./Bubblestrap-*.AppImage`.
+3. Follow the prompts to install Sober.
+4. In Settings, use the link handler button once so browser links open in Bubblestrap.
+
+The Linux build is in beta. If you hit a bug, open an issue or tell us in the Discord.
+
